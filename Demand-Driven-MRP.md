@@ -5,6 +5,6 @@ We welcome all contributions to the project. Please make sure to respect the [OC
 * We expect comprehensive tests that cover the functionality that you are proposing.
 * Pull requests can only be merged by the [DDMRP Maintainers Team](https://github.com/orgs/OCA/teams/ddmrp-maintainers) or exceptionally by the [OCA Core Maintainers](https://github.com/orgs/OCA/teams/core-maintainers).
 
-If you plan to actively contribute we strongly encourage to first familiarize with this methodology.
+If you plan to actively contribute we strongly encourage you to first familiarize with this methodology.
 
 
